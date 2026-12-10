@@ -1,23 +1,4 @@
-/* À AJOUTER À LA FIN DE TON styles.css EXISTANT */
-
-/* Cartes projets logiciels */
 .art-software{display:grid;place-items:center;background:linear-gradient(145deg,#14243b,#0a1425)}
 .code-snippet{font:10px/1.8 "DM Mono",monospace;color:#8fe9dc;background:#0a1926dd;border:1px solid #54ddcb40;border-radius:8px;padding:14px 16px;max-width:78%;white-space:pre-wrap;word-break:break-word;box-shadow:0 15px 40px #0007}
-
-/* Lien GitHub sur les cartes */
 .project-link{display:inline-block;margin-top:16px;font:10px "DM Mono",monospace;letter-spacing:.08em;color:#43dfcf}
 .project-link:hover{text-decoration:underline}
-
-/* Certifications sans flèche : 2 colonnes */
-.cert-row{grid-template-columns:80px 1fr}
-
-/* Accessibilité */
-a:focus-visible{outline:2px solid #43dfcf;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none}}
-
-/* Mobile : barre de navigation en bas */
-@media(max-width:580px){
-  .site-header nav{display:flex;position:fixed;bottom:0;left:0;right:0;justify-content:space-around;gap:0;background:#0c1423f2;padding:12px 8px;border-top:1px solid #ffffff18;z-index:10}
-  .site-footer{padding-bottom:75px}
-  .cert-row{grid-template-columns:55px 1fr}
-}

@@ -1,133 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aymen Tayari — Embedded Systems, IoT, FPGA and Edge AI engineering portfolio.">
-  <title>Aymen Tayari | Embedded Systems & IoT Engineer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aymen Tayari — Embedded Systems, IoT and AI Engineering Portfolio." />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Aymen Tayari | Embedded Systems & AI Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">AT</span><span>AYMEN<span class="brand-muted">.DEV</span></span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a>
+    <a class="brand" href="#home"><span class="brand-mark">AT</span><span>AYMEN<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
     </nav>
-    <a class="header-cta" href="#contact">Let’s connect <span>↗</span></a>
   </header>
 
   <main>
-    <section class="hero section-wrap" id="home">
+    <section class="hero section" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> ENGINEERING PORTFOLIO · TUNISIA</div>
+        <div class="eyebrow"><span class="status-dot"></span> ENGINEERING STUDENT · TUNISIA</div>
         <h1>Building at the<br><span class="gradient-text">edge of innovation.</span></h1>
-        <p class="hero-role">Embedded Systems <i>/</i> IoT <i>/</i> FPGA <i>/</i> Edge AI</p>
-        <p class="hero-intro">I’m Aymen Tayari, an engineering student at ESPRIT focused on embedded systems, connected devices and intelligent edge solutions. I enjoy turning hardware, software and data into practical engineering systems.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↓</span></a>
-          <a class="button button-secondary" href="CV_Aymen_Tayari.pdf" target="_blank" rel="noopener">View résumé <span>↗</span></a>
-        </div>
-        <div class="hero-meta"><span>ESPRIT · Engineering student</span><span class="meta-separator">/</span><span>Tunis, Tunisia</span></div>
+        <p class="hero-lead">I'm <strong>Aymen Tayari</strong>, an engineering student focused on Embedded Systems, IoT and Embedded AI. I enjoy turning ideas into intelligent systems that connect hardware, software and data.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↘</span></a><a class="btn btn-ghost" href="#contact">Get in touch <span>↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN TUNISIA</span><span class="meta-line"></span><span>OPEN TO PFE OPPORTUNITIES</span></div>
       </div>
-      <div class="hero-visual" aria-label="Abstract embedded systems circuit illustration">
-        <div class="visual-top"><span>CORE SYSTEM</span><span class="live-label">● ONLINE</span></div>
-        <div class="chip-scene">
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-          <div class="chip"><div class="chip-inner"><span class="chip-symbol">⌘</span><strong>EDGE</strong><small>INTELLIGENCE</small></div></div>
-          <span class="node node-one">IoT</span><span class="node node-two">AI</span><span class="node node-three">FPGA</span>
-          <span class="circuit circuit-one"></span><span class="circuit circuit-two"></span><span class="circuit circuit-three"></span>
-        </div>
-        <div class="visual-bottom"><span>HARDWARE</span><span>+</span><span>SOFTWARE</span><span>+</span><span>DATA</span></div>
+      <div class="hero-visual" aria-label="Abstract embedded technology illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-chip"><div class="chip-top">AT / 01</div><div class="chip-symbol">⌘</div><div class="chip-bottom">SYSTEM ONLINE</div></div>
+        <div class="float-card card-iot"><span class="mini-icon">⌁</span><div><b>IoT</b><small>Connected systems</small></div></div>
+        <div class="float-card card-ai"><span class="mini-icon">✳</span><div><b>AI</b><small>Edge intelligence</small></div></div>
+        <div class="float-card card-embedded"><span class="mini-icon">▦</span><div><b>Embedded</b><small>Hardware × Software</small></div></div>
+        <div class="visual-caption">HARDWARE <span>+</span> SOFTWARE <span>+</span> INTELLIGENCE</div>
       </div>
-      <div class="hero-index">01 <span>—</span> PORTFOLIO</div>
+      <a class="scroll-cue" href="#about">SCROLL TO DISCOVER <span>↓</span></a>
     </section>
 
-    <section class="section-wrap section-block" id="about">
-      <div class="section-heading"><span class="section-number">01 / ABOUT</span><h2>Curious by design.<br><span class="muted-heading">Engineer by practice.</span></h2></div>
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / ABOUT ME</div>
       <div class="about-grid">
-        <p class="about-lead">I’m an engineering student at <strong>ESPRIT</strong>, specializing in Embedded Systems and Mobile. My experience spans IoT monitoring platforms, FPGA design and the integration of AI models on embedded hardware.</p>
-        <div class="about-details">
-          <div class="detail-row"><span>FOCUS</span><strong>Embedded systems · IoT · Edge AI</strong></div>
-          <div class="detail-row"><span>EDUCATION</span><strong>Engineering degree, ESPRIT <small>2022 — Present</small></strong></div>
-          <div class="detail-row"><span>LOCATION</span><strong>Tunis, Tunisia</strong></div>
-          <div class="detail-row"><span>LANGUAGES</span><strong>Arabic · French · English</strong></div>
-        </div>
+        <div><h2>Curious by nature.<br><span class="muted-heading">Engineer by passion.</span></h2></div>
+        <div class="about-text"><p>I'm currently studying Engineering in Embedded Systems at <strong>ESPRIT School of Engineering</strong>. My background and interests sit at the intersection of electronics, computer science and artificial intelligence.</p><p>From microcontrollers and FPGA designs to connected platforms and machine learning, I like understanding how systems work end-to-end — then building practical solutions that make them smarter, more reliable and more useful.</p><div class="about-facts"><div><b>Embedded</b><span>Real-time & firmware</span></div><div><b>IoT</b><span>Connected architectures</span></div><div><b>AI</b><span>Machine learning & Edge AI</span></div></div></div>
       </div>
     </section>
 
-    <section class="section-wrap section-block" id="projects">
-      <div class="section-heading"><span class="section-number">02 / SELECTED WORK</span><h2>Projects that connect<br><span class="muted-heading">the physical and digital.</span></h2></div>
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-art art-monitor"><div class="monitor-grid"></div><div class="monitor-panel"><span class="panel-label">ENVIRONMENTAL MONITORING</span><div class="chart-line"></div><div class="metric-row"><b>MQTT</b><b>INFLUXDB</b><b>GRAFANA</b></div></div><span class="art-code">01 / IOT</span></div>
-          <div class="project-content"><div class="project-type">INTERNSHIP · JUL — AUG 2026</div><h3>Environmental Monitoring Platform</h3><p>Developed a multi-room environmental monitoring solution at Sagemcom using Raspberry Pi devices, AHT10 sensors and MQTT communication. Deployed a centralized Node-RED, InfluxDB and Grafana platform with an AI analysis module.</p><div class="tags"><span>Raspberry Pi</span><span>AHT10</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>Python</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-fpga"><div class="fpga-board"><span>FPGA</span><i></i><i></i><i></i><i></i></div><span class="art-code">02 / DIGITAL DESIGN</span></div>
-          <div class="project-content"><div class="project-type">FPGA · OCT 2026</div><h3>Driver Drowsiness Detection</h3><p>Designed a VHDL finite-state machine to detect fatigue and microsleep states and manage alerts. Also developed an alternative hardware/software co-design architecture using Nios II and C.</p><div class="tags"><span>VHDL</span><span>Quartus</span><span>ModelSim</span><span>Nios II</span><span>C</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-aquarium"><div class="water-wave"></div><div class="sensor-dot"></div><span class="art-code">03 / CONNECTED SYSTEMS</span></div>
-          <div class="project-content"><div class="project-type">IOT · JAN 2026</div><h3>Smart Aquarium Monitoring</h3><p>Built a connected aquarium monitoring system integrating sensors and actuators, real-time supervision and automation.</p><div class="tags"><span>ESP32</span><span>Raspberry Pi</span><span>MQTT</span><span>Firebase</span><span>ThingsBoard</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-weather"><div class="weather-sun"></div><div class="weather-wave"></div><span class="art-code">04 / EDGE AI</span></div>
-          <div class="project-content"><div class="project-type">EMBEDDED AI · DEC 2025</div><h3>Intelligent Portable Weather Station</h3><p>Developed a sensor data acquisition system based on STM32F4 and integrated an embedded AI model using TensorFlow Lite Micro to predict alerts.</p><div class="tags"><span>STM32F4</span><span>TensorFlow Lite Micro</span><span>Edge AI</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-station"><div class="station-core">WX</div><span class="art-code">05 / EMBEDDED</span></div>
-          <div class="project-content"><div class="project-type">EMBEDDED SYSTEMS · NOV 2025</div><h3>Connected Weather Station</h3><p>Created a multi-board architecture with UART, SPI and I2C communication, SD-card data storage and alert management.</p><div class="tags"><span>Arduino Uno</span><span>I2C</span><span>UART</span><span>SPI</span><span>SD Card</span></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-devops"><div class="devops-flow"><b>CODE</b><span>→</span><b>BUILD</b><span>→</span><b>DEPLOY</b></div><span class="art-code">06 / DEVOPS</span></div>
-          <div class="project-content"><div class="project-type">DEVOPS · NOV 2025</div><h3>CI/CD DevOps Pipeline</h3><p>Worked on build automation, containerization, deployment and monitoring using a modern DevOps toolchain.</p><div class="tags"><span>Jenkins</span><span>Docker</span><span>Kubernetes</span><span>Prometheus</span><span>Grafana</span></div></div>
-        </article>
-      </div>
-      <p class="section-note">Project summaries are based on the work and experience described in my résumé.</p>
-    </section>
-
-    <section class="section-wrap section-block" id="skills">
-      <div class="section-heading"><span class="section-number">03 / TOOLKIT</span><h2>Technologies I<br><span class="muted-heading">work with.</span></h2></div>
+    <section class="section skills-section" id="skills">
+      <div class="section-kicker">02 / TECHNICAL TOOLKIT</div><div class="section-heading"><h2>Tools I work with<span class="accent">.</span></h2><p>A multidisciplinary toolkit for designing, developing and deploying intelligent systems.</p></div>
       <div class="skills-grid">
-        <div class="skill-group"><span class="skill-index">01</span><h3>Programming</h3><p>Python · C · C++ · Java · C# · JavaScript · PHP · VHDL</p></div>
-        <div class="skill-group"><span class="skill-index">02</span><h3>Embedded & IoT</h3><p>STM32 · ESP32 · Arduino · Raspberry Pi · FreeRTOS · MQTT · Node-RED · UART · SPI · I2C</p></div>
-        <div class="skill-group"><span class="skill-index">03</span><h3>FPGA & Digital Design</h3><p>Quartus Prime · ModelSim · Platform Designer · Nios II</p></div>
-        <div class="skill-group"><span class="skill-index">04</span><h3>AI & Edge AI</h3><p>TensorFlow Lite Micro · Deep Learning · XGBoost · Autoencoders · Anomaly Detection</p></div>
-        <div class="skill-group"><span class="skill-index">05</span><h3>Systems & DevOps</h3><p>Linux / Debian · Docker · Kubernetes · Jenkins · AWS · Proxmox · Prometheus · Grafana</p></div>
-        <div class="skill-group"><span class="skill-index">06</span><h3>Databases & Development</h3><p>InfluxDB · MySQL · SQL Server · Firebase · Spring Boot · Angular · REST APIs</p></div>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Embedded Systems</h3><div class="tags"><span>STM32</span><span>ESP32</span><span>Raspberry Pi</span><span>Arduino</span><span>FreeRTOS</span><span>Linux</span><span>VHDL</span><span>FPGA</span></div></article>
+        <article class="skill-card"><div class="skill-icon">◉</div><h3>IoT & Connectivity</h3><div class="tags"><span>MQTT</span><span>BLE</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>I²C</span><span>UART</span></div></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>AI & Data</h3><div class="tags"><span>Python</span><span>Scikit-learn</span><span>TensorFlow Lite</span><span>OpenCV</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Software & Tools</h3><div class="tags"><span>C / C++</span><span>Java</span><span>Spring Boot</span><span>C# / .NET</span><span>SQL</span><span>Git</span><span>Docker</span><span>Quartus</span></div></article>
       </div>
     </section>
 
-    <section class="section-wrap section-block" id="certifications">
-      <div class="section-heading"><span class="section-number">04 / LEARNING</span><h2>Certifications &<br><span class="muted-heading">continuous learning.</span></h2></div>
-      <div class="cert-list">
-        <div class="cert-row"><span class="cert-year">2026</span><div><h3>NVIDIA</h3><p>Fundamentals of Deep Learning · Applications of AI for Anomaly Detection · Generative AI with Diffusion Models</p></div><span class="cert-arrow">↗</span></div>
-        <div class="cert-row"><span class="cert-year">2026</span><div><h3>AWS Academy</h3><p>Graduate — Cloud Foundations</p></div><span class="cert-arrow">↗</span></div>
-        <div class="cert-row"><span class="cert-year">2026</span><div><h3>The Hashgraph Association</h3><p>Hedera Certified Foundation · Hedera Certified Developer Associate · Hedera Business Foundation</p></div><span class="cert-arrow">↗</span></div>
-        <div class="cert-row"><span class="cert-year">2025</span><div><h3>Cisco</h3><p>CCNA Routing and Switching</p></div><span class="cert-arrow">↗</span></div>
-        <div class="cert-row"><span class="cert-year">2025</span><div><h3>Designet</h3><p>Angular & Spring Boot</p></div><span class="cert-arrow">↗</span></div>
+    <section class="section projects-section" id="projects">
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="section-heading projects-heading"><div><h2>Projects & experiments<span class="accent">.</span></h2><p>A selection of academic, personal and internship projects.</p></div><span class="project-count">09 PROJECTS</span></div>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All work <span>09</span></button><button class="filter-btn" data-filter="embedded">Embedded</button><button class="filter-btn" data-filter="iot">IoT</button><button class="filter-btn" data-filter="ai">AI / Data</button><button class="filter-btn" data-filter="software">Software</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card featured" data-category="iot ai"><div class="project-visual visual-monitor"><span class="visual-label">INTERNSHIP PROJECT</span><div class="monitor-ui"><div class="monitor-top"><i></i><i></i><i></i><span>SERVER ROOM / LIVE</span></div><div class="monitor-stats"><div><small>TEMPERATURE</small><b>24.8°<em>C</em></b><span class="chart-line"></span></div><div><small>HUMIDITY</small><b>48.2<em>%</em></b><span class="chart-line chart-two"></span></div></div><div class="monitor-status"><span></span> SYSTEM NORMAL</div></div></div><div class="project-content"><div class="project-type">01 — IOT / EMBEDDED AI</div><h3>Smart Server Room Monitoring</h3><p>Designed a centralized monitoring solution for server-room temperature and humidity. Raspberry Pi nodes collect AHT10 sensor data and publish it via MQTT to a shared platform for visualization, threshold monitoring and intelligent risk analysis.</p><div class="project-tags"><span>Raspberry Pi</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>Python AI</span></div><div class="project-footer"><span>SAGEMCOM · INTERNSHIP</span><a href="#contact" class="text-link">Project details <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="embedded ai"><div class="project-art worksafe-art"><div class="brace-ring"></div><span class="art-code">WEARABLE / 02</span><span class="art-label">WORKSAFE</span><span class="art-sub">MOTION · FATIGUE · SAFETY</span></div><div class="project-content"><div class="project-type">02 — EMBEDDED / IOT</div><h3>WorkSafe — Smart Knee Brace</h3><p>ESP32-based wearable prototype using motion and temperature sensors to monitor movement and support fatigue/risk detection. Includes BLE communication and local feedback through LEDs, vibration and buzzer.</p><div class="project-tags"><span>ESP32</span><span>MPU6050</span><span>LM35</span><span>BLE</span><span>Arduino</span></div><div class="project-footer"><span>PERSONAL / ACADEMIC</span><a href="https://github.com/tayaria/WorkSafe" target="_blank" rel="noreferrer" class="text-link">View on GitHub <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="ai"><div class="project-art weather-art"><div class="weather-sun">☼</div><div class="weather-cloud">☁</div><span class="art-code">ML / 03</span><span class="art-label">SEATTLE WEATHER</span><span class="art-sub">CLASSIFICATION MODEL</span></div><div class="project-content"><div class="project-type">03 — MACHINE LEARNING</div><h3>Seattle Weather Analysis</h3><p>Machine learning classification project exploring weather data and comparing KNN and Decision Tree approaches, with cross-validation and hyperparameter tuning using GridSearchCV.</p><div class="project-tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span></div><div class="project-footer"><span>DATA SCIENCE</span><a href="https://github.com/tayaria/Seattle-Weather-Analysis---Machine-Learning-Classification" target="_blank" rel="noreferrer" class="text-link">View on GitHub <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="ai embedded"><div class="project-art color-art"><div class="color-lens"><i></i><i></i><i></i><i></i></div><span class="art-code">VISION / 04</span><span class="art-label">COLOR DETECTION</span><span class="art-sub">REAL-TIME COMPUTER VISION</span></div><div class="project-content"><div class="project-type">04 — COMPUTER VISION</div><h3>Real-Time Color Detection</h3><p>Computer vision application that detects selected colors from a live webcam stream using HSV color-space thresholds and OpenCV.</p><div class="project-tags"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>HSV</span></div><div class="project-footer"><span>PERSONAL PROJECT</span><a href="https://github.com/tayaria/color-detection" target="_blank" rel="noreferrer" class="text-link">View on GitHub <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="software"><div class="project-art airport-art"><div class="airport-lines"><span>✈</span><i></i><i></i><i></i></div><span class="art-code">.NET / 05</span><span class="art-label">AIRPORT MANAGEMENT</span><span class="art-sub">FLIGHTS · PASSENGERS · BOOKINGS</span></div><div class="project-content"><div class="project-type">05 — BACKEND DEVELOPMENT</div><h3>Airport Management System</h3><p>Layered management application for flights, aircraft, passengers and reservations, built with Entity Framework Core and SQL Server. Applies Repository Pattern, service layer, dependency injection and LINQ.</p><div class="project-tags"><span>C#</span><span>.NET 8</span><span>EF Core</span><span>SQL Server</span></div><div class="project-footer"><span>ACADEMIC PROJECT</span><a href="https://github.com/tayaria/Airport-Management" target="_blank" rel="noreferrer" class="text-link">View on GitHub <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="software"><div class="project-art spring-art"><div class="spring-cube">S</div><span class="art-code">JAVA / 06</span><span class="art-label">TP FOYER</span><span class="art-sub">SPRING BOOT MANAGEMENT</span></div><div class="project-content"><div class="project-type">06 — BACKEND DEVELOPMENT</div><h3>TP Foyer — Management System</h3><p>Spring Boot application covering CRUD operations, entity relationships, DTOs, persistence with Spring Data JPA, JPQL queries, scheduled tasks and AOP concepts.</p><div class="project-tags"><span>Java 17</span><span>Spring Boot</span><span>JPA</span><span>MySQL</span><span>Swagger</span></div><div class="project-footer"><span>ACADEMIC PROJECT</span><a href="https://github.com/tayaria/tpFoyer" target="_blank" rel="noreferrer" class="text-link">View on GitHub <b>↗</b></a></div></div></article>
+
+        <article class="project-card" data-category="embedded ai"><div class="project-art fpga-art"><div class="fpga-grid"></div><span class="art-code">FPGA / 07</span><span class="art-label">DRIVER DROWSINESS</span><span class="art-sub">VHDL · FSM · DIGITAL DESIGN</span></div><div class="project-content"><div class="project-type">07 — FPGA / DIGITAL DESIGN</div><h3>Driver Drowsiness Detection</h3><p>FPGA-oriented driver vigilance project developed in VHDL, with a finite-state-machine approach to represent vigilance states and trigger alerts.</p><div class="project-tags"><span>VHDL</span><span>FPGA</span><span>Quartus</span><span>ModelSim</span><span>FSM</span></div><div class="project-footer"><span>ACADEMIC PROJECT</span><span class="availability">Details available on request</span></div></div></article>
+
+        <article class="project-card" data-category="embedded ai iot"><div class="project-art stm-art"><div class="weather-station"><span>°C</span><i></i><b>STM32</b></div><span class="art-code">EDGE AI / 08</span><span class="art-label">SMART WEATHER STATION</span><span class="art-sub">TINYML · SENSOR DATA</span></div><div class="project-content"><div class="project-type">08 — EMBEDDED AI</div><h3>STM32 Smart Weather Station</h3><p>Embedded weather-station concept combining STM32 hardware, sensor data acquisition and TensorFlow Lite for Microcontrollers for on-device intelligence.</p><div class="project-tags"><span>STM32</span><span>TensorFlow Lite Micro</span><span>C/C++</span><span>Sensors</span></div><div class="project-footer"><span>ACADEMIC PROJECT</span><span class="availability">Details available on request</span></div></div></article>
+
+        <article class="project-card" data-category="embedded iot"><div class="project-art aquarium-art"><div class="aquarium"><span class="fish">◀</span><i class="bubble b1"></i><i class="bubble b2"></i><i class="bubble b3"></i></div><span class="art-code">CONNECTED DEVICE / 09</span><span class="art-label">SMART AQUARIUM</span><span class="art-sub">ESP32 · CONNECTED MONITORING</span></div><div class="project-content"><div class="project-type">09 — IOT / EMBEDDED</div><h3>ESP32 Connected Aquarium</h3><p>Connected aquarium prototype built around an ESP32, exploring sensor-based monitoring and remote supervision of aquarium conditions.</p><div class="project-tags"><span>ESP32</span><span>IoT</span><span>Sensors</span><span>Embedded C++</span></div><div class="project-footer"><span>PERSONAL PROJECT</span><span class="availability">Details available on request</span></div></div></article>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="section-wrap contact-inner">
-        <span class="section-number">05 / CONTACT</span>
-        <h2>Have a project<br>in mind? <span class="gradient-text">Let’s talk.</span></h2>
-        <p>I’m interested in opportunities involving embedded systems, IoT, FPGA and Edge AI.</p>
-        <a class="contact-email" href="mailto:aymentayari191@gmail.com">aymentayari191@gmail.com <span>↗</span></a>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-          <a href="https://github.com/" target="_blank" rel="noopener">GitHub <span>↗</span></a>
-          <span>+216 51 249 712</span>
-        </div>
-        <p class="link-reminder">Replace the LinkedIn and GitHub links with your personal profile URLs before publishing.</p>
-      </div>
+    <section class="section experience-section" id="experience">
+      <div class="section-kicker">04 / EXPERIENCE & EDUCATION</div><div class="section-heading"><h2>My journey<span class="accent">.</span></h2><p>Learning through engineering practice, experimentation and teamwork.</p></div>
+      <div class="timeline"><div class="timeline-item"><div class="timeline-date">INTERNSHIP</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Embedded / IoT Engineering Intern</h3><h4>Sagemcom · El Mourouj, Tunisia</h4><p>Worked on a centralized server-room environmental monitoring solution using Raspberry Pi, AHT10 sensors, MQTT, Node-RED, InfluxDB and Grafana, with Python-based intelligent monitoring.</p><div class="timeline-tags"><span>IoT Architecture</span><span>Monitoring</span><span>Edge / AI</span></div></div></div><div class="timeline-item"><div class="timeline-date">ENGINEERING STUDIES</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Engineering Studies — Embedded Systems</h3><h4>ESPRIT School of Engineering · Tunisia</h4><p>Developing skills across embedded electronics, software engineering, real-time systems, IoT architectures, FPGA design and artificial intelligence.</p></div></div></div>
     </section>
+
+    <section class="section contact-section" id="contact"><div class="contact-panel"><div class="section-kicker">05 / GET IN TOUCH</div><div class="contact-grid"><div><h2>Have a project<br>in <span class="gradient-text">mind?</span></h2><p>I'm interested in PFE opportunities and engineering projects around embedded systems, IoT, FPGA and Edge AI. Let's connect.</p></div><div class="contact-links"><a href="mailto:aymen.tayari@email.com" class="contact-link"><span>Email</span><b>Let's discuss <i>↗</i></b></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="contact-link"><span>LinkedIn</span><b>Connect with me <i>↗</i></b></a><a href="https://github.com/tayaria" target="_blank" rel="noreferrer" class="contact-link"><span>GitHub</span><b>Explore repositories <i>↗</i></b></a></div></div><div class="contact-note">REPLACING THE PLACEHOLDER EMAIL / LINKEDIN WITH YOUR DIRECT CONTACT DETAILS IS RECOMMENDED.</div></div></section>
   </main>
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">AT</span><span>AYMEN<span class="brand-muted">.DEV</span></span></a><span>Designed & built with curiosity.</span><span>© 2026 Aymen Tayari</span></footer>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">AT</span><span>AYMEN<span class="brand-dot">.</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Aymen Tayari</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
